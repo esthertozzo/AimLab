@@ -61,7 +61,7 @@ export default function Home() {
             background: 'red',
             position: 'absolute',
             left: alvo.x,
-            right: alvo.y,
+            top: alvo.y,
             cursor: "pointer"
           }}></div>
         )}
